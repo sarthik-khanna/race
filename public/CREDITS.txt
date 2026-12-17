@@ -1,0 +1,3 @@
+3D models, palette texture and sounds by Kenney (www.kenney.nl), from
+https://github.com/KenneyNL/Starter-Kit-Racing, licensed CC0 1.0.
+Skid sound by Landeplage (https://github.com/Landeplage), licensed CC0 1.0.

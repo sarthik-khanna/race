@@ -1,0 +1,25 @@
+:root {
+  --ink: #12343b;
+  --ink-soft: #235059;
+  --sky: #9edbe4;
+  --sun: #ffd23f;
+  --coral: #ff5a3c;
+  --grass: #57b07f;
+  --paper: #fff;
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  color: var(--ink);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body, #app { height: 100%; overflow: hidden; }
+body { background: var(--sky); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; touch-action: manipulation; }
+button:disabled { opacity: 0.6; cursor: default; }
+:focus-visible { outline: 4px solid var(--sun); outline-offset: 3px; }
+h1, h2, .logo, .primary { font-weight: 800; font-style: italic; line-height: 1; }
+.logo { font-size: 1.75rem; }
+.primary { background: var(--coral); color: var(--ink); padding: 0.75rem 1.5rem; font-size: 1.5rem; border-radius: 6px; }
+.primary:active { transform: translateY(2px); }
+.ghost { background: transparent; text-decoration: underline; text-underline-offset: 4px; padding: 0.75rem; font-size: 1.125rem; }
